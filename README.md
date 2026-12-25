@@ -1,6 +1,6 @@
 ## HELLO there 👋
 
-# [Your Name]'s Digital Literacy & AI Portfolio
+# Samnang Sovithyea Digital Literacy & AI Portfolio
 
 ## About Me
 I am a Year [1] TELCOMMUNICATION AND NETWORKING student at CADT in Phnom Penh.
